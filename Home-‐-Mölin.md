@@ -1,2 +1,2 @@
-#EAP Clicker
-### Me teeme mingi normi pela siia, vist.
+# EAP Clicker
+Me teeme mingi normi pela siia vist.
